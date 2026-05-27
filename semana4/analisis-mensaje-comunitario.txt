@@ -1,8 +1,8 @@
 Análisis de mensaje comunitario – Módulo 2 Semana 1 Día 2
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Angeli Florez
+Fecha: 28/05/2026
+Nombre de la rama: angeli_florez
 
 Lee el aviso mostrado por el servidor y responde.
 
@@ -10,21 +10,21 @@ Aviso base:
 "Verifica la fuente, confirma la fecha y usa lenguaje respetuoso."
 
 1. ¿El mensaje es claro?
-
 Respuesta:
+Sí, el mensaje indica claramente que se debe comprobar la fuente y la fecha y emplear un lenguaje respetuoso, lo cual facilita la comprensión del lector.
 
 2. ¿El mensaje ayuda a prevenir desinformación?
-
 Respuesta:
+Sí, al solicitar verificar la fuente y la fecha se fomenta la veracidad, y al pedir lenguaje respetuoso se promueve una comunicación constructiva, reduciendo la difusión de información errónea.
 
 3. ¿Qué le agregarías para hacerlo más útil para una comunidad?
-
 Respuesta:
+Incluiría un enlace a la fuente original y una breve explicación del contexto del aviso, así como un ejemplo de cómo reformularlo de forma más inclusiva.
 
 4. ¿Qué riesgo existe si una plataforma publica avisos confusos?
-
 Respuesta:
+Puede generar malentendidos, propagar información incorrecta y disminuir la confianza de la comunidad en la plataforma, lo que lleva a decisiones basadas en datos erróneos.
 
 5. Escribe una versión mejorada del aviso comunitario:
-
 Respuesta:
+"Verifica siempre la fuente y la fecha de la información. Utiliza un lenguaje respetuoso y claro, y proporciona enlaces a la fuente original para que la comunidad pueda confirmar los datos."
